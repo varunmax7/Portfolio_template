@@ -1,0 +1,109 @@
+{% extends "layout.html" %}
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="text-center text-neon">Contact Me</h1>
+
+    <div class="form-container">
+        <form>
+            <div class="mb-3">
+                <label class="form-label text-neon">Your Name</label>
+                <input type="text" class="form-control glass-input" placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+                <label class="form-label text-neon">Your Email</label>
+                <input type="email" class="form-control glass-input" placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+                <label class="form-label text-neon">Your Message</label>
+                <textarea class="form-control glass-input" rows="4" placeholder="Write your message..."></textarea>
+            </div>
+            <button class="btn btn-glow">Send Message</button>
+        </form>
+    </div>
+</div>
+
+<style>
+    /* Background & Typography */
+    body {
+        background: #0a0a0a;
+        color: #fff;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* Section Heading */
+    .text-neon {
+        color: #0ff;
+        text-shadow: 0px 0px 10px #0ff;
+    }
+
+    /* Glassmorphism Form Container */
+    .form-container {
+        max-width: 500px;
+        margin: 30px auto;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        box-shadow: 0px 0px 10px rgba(0, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 20px;
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    /* Input Fields */
+    .glass-input {
+        background: rgba(255, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: #fff;
+        padding: 10px;
+        border-radius: 8px;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .glass-input::placeholder {
+        color: rgba(255, 255, 255, 0.6);
+    }
+
+    .glass-input:focus {
+        background: rgba(255, 255, 255, 0.3);
+        outline: none;
+        box-shadow: 0px 0px 10px rgba(0, 255, 255, 0.4);
+    }
+
+    /* Glowing Button */
+    .btn-glow {
+        display: block;
+        width: 100%;
+        margin-top: 10px;
+        padding: 10px;
+        font-size: 1rem;
+        font-weight: bold;
+        color: black;
+        background: #0ff;
+        border-radius: 50px;
+        text-decoration: none;
+        box-shadow: 0px 0px 15px rgba(0, 255, 255, 0.8);
+        transition: all 0.3s ease-in-out;
+        border: none;
+    }
+
+    .btn-glow:hover {
+        background: #00e6e6;
+        box-shadow: 0px 0px 20px rgba(0, 255, 255, 1);
+        transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+{% endblock %}

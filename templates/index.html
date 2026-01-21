@@ -1,0 +1,82 @@
+{% extends "layout.html" %}
+{% block title %}Home - My Portfolio{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1 class="hero-title">Hi, I'm <span class="text-neon">VARUN</span></h1>
+    <p class="hero-subtitle">🚀 Building the future, one project at a time.</p>
+    <a href="{{ url_for('projects') }}" class="btn btn-glow">See My Work</a>
+</section>
+
+<style>
+    /* Background & Typography */
+    body {
+        background: #0a0a0a;
+        color: #fff;
+        font-family: 'Poppins', sans-serif;
+        text-align: center;
+    }
+
+    /* Hero Section */
+    .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+        font-weight: bold;
+        text-shadow: 0px 0px 15px rgba(0, 255, 255, 0.8);
+    }
+
+    .text-neon {
+        color: #0ff;
+        text-shadow: 0px 0px 10px #0ff;
+    }
+
+    .hero-subtitle {
+        font-size: 1.5rem;
+        opacity: 0.8;
+        margin-top: 10px;
+    }
+
+    /* Button */
+    .btn-glow {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 25px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: black;
+        background: #0ff;
+        border-radius: 50px;
+        text-decoration: none;
+        box-shadow: 0px 0px 15px rgba(0, 255, 255, 0.8);
+        transition: all 0.3s ease-in-out;
+    }
+
+    .btn-glow:hover {
+        background: #00e6e6;
+        box-shadow: 0px 0px 20px rgba(0, 255, 255, 1);
+        transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+{% endblock %}

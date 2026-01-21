@@ -1,0 +1,58 @@
+{% extends "layout.html" %}
+{% block title %}About Me{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="text-center text-neon">About Me</h1>
+
+    <div class="row align-items-center mt-5">
+        <div class="col-md-4 text-center">
+            <img src="{{ url_for('static', filename='profile.jpg') }}"
+                 class="img-fluid rounded-circle shadow-glow"
+                 alt="Profile Photo">
+        </div>
+
+        <div class="col-md-8">
+            <div class="glassmorphism p-4">
+                <p class="lead">👋 Hi! I'm a passionate **developer** who loves creating **futuristic** and **user-friendly** web applications.</p>
+                <p class="lead">🚀 My expertise includes **Python, Flask, JavaScript, React**, and more!</p>
+                <p class="lead">🎯 Always learning, always building.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        background: #0a0a0a;
+        color: #fff;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .text-neon {
+        color: #0ff;
+        text-shadow: 0px 0px 10px #0ff;
+    }
+
+    .glassmorphism {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        box-shadow: 0px 0px 10px rgba(0, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .shadow-glow {
+        box-shadow: 0px 0px 15px rgba(0, 255, 255, 0.5);
+    }
+
+    .container {
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+{% endblock %}

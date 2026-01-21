@@ -1,0 +1,79 @@
+{% extends "layout.html" %}
+{% block title %}Project 1 - My Portfolio{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="text-center text-neon">🚀 Project 1</h1>
+
+    <div class="project-container">
+        <img src="{{ url_for('static', filename='project1.jpg') }}" class="project-img" alt="Project 1">
+        <p class="project-desc">This is an amazing project that showcases cutting-edge technology.</p>
+        <a href="https://github.com/yourgithub/project1" class="btn btn-glow" target="_blank">View on GitHub</a>
+    </div>
+</div>
+
+<style>
+    /* Project Page Styling */
+    .text-neon {
+        color: #0ff;
+        text-shadow: 0px 0px 10px #0ff;
+    }
+
+    .project-container {
+        max-width: 700px;
+        margin: auto;
+        text-align: center;
+        padding: 20px;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        box-shadow: 0px 0px 10px rgba(0, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    .project-img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .project-desc {
+        font-size: 1.2rem;
+        margin-top: 10px;
+        color: #ddd;
+    }
+
+    /* Glowing Button */
+    .btn-glow {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 20px;
+        font-size: 1rem;
+        font-weight: bold;
+        color: black;
+        background: #0ff;
+        border-radius: 50px;
+        text-decoration: none;
+        box-shadow: 0px 0px 15px rgba(0, 255, 255, 0.8);
+        transition: all 0.3s ease-in-out;
+    }
+
+    .btn-glow:hover {
+        background: #00e6e6;
+        box-shadow: 0px 0px 20px rgba(0, 255, 255, 1);
+        transform: scale(1.05);
+    }
+
+    /* Fade-in animation */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+{% endblock %}
